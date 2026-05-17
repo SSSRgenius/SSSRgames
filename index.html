@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>☭ ИГРЫ ЗОНЫ ☭</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header-content">
+            <div class="emblem"><span class="star">★</span></div>
+            <div class="title-block">
+                <h1 class="main-title">АРКАДЫ ЗОНЫ</h1>
+                <p class="subtitle">Министерство Цифрового Досуга СССР</p>
+            </div>
+            <div class="emblem"><span class="star">★</span></div>
+        </div>
+        <div class="header-line"></div>
+    </header>
+
+    <nav class="game-nav">
+        <div class="tags-container" id="tagsContainer"></div>
+    </nav>
+
+    <main class="main-content">
+        <section class="page active" id="page-home">
+            <div class="welcome-box">
+                <h2>☭ ТОВАРИЩ! ☭</h2>
+                <p>Выбери программу для тренировки духа.</p>
+                <div class="stats-bar">
+                    <div class="stat-item"><span id="bestStalker">0</span><small>Рекорд: Сталкер</small></div>
+                    <div class="stat-item"><span id="bestPong">0</span><small>Рекорд: Понг</small></div>
+                    <div class="stat-item"><span id="bestFrog">0</span><small>Рекорд: Лягушка</small></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="page" id="page-stalker">
+            <h2 class="game-title">✦ S.T.A.L.K.E.R. RUN ✦</h2>
+            <p class="desc">Беги из Зоны! Пробел или Клик — прыжок. Избегай аномалий.</p>
+            <div class="game-board-wrapper">
+                <canvas id="stalkerCanvas" width="600" height="300"></canvas>
+            </div>
+            <div class="controls">
+                <p id="stalkerScore">Дистанция: 0м</p>
+                <button class="btn" onclick="startStalker()">ВЫХОД НА ЗАДАНИЕ</button>
+            </div>
+        </section>
+
+        <section class="page" id="page-pong">
+            <h2 class="game-title">✦ ЭЛЕКТРОНИКА ИМП-02 ✦</h2>
+            <p class="desc">Теннис. Мышь — управление ракеткой.</p>
+            <div class="game-board-wrapper">
+                <canvas id="pongCanvas" width="400" height="300"></canvas>
+            </div>
+            <div class="controls">
+                <p id="pongScoreDisplay">Счёт: 0 : 0</p>
+                <button class="btn" onclick="startPong()">НАЧАТЬ МАТЧ</button>
+            </div>
+        </section>
+
+        <section class="page" id="page-frog">
+            <h2 class="game-title">✦ КОСМО-ЛЯГУШКА ✦</h2>
+            <p class="desc">Стрелки ВЛЕВО/ВПРАВО. Прыгай по люкам, не падай!</p>
+            <div class="game-board-wrapper">
+                <canvas id="frogCanvas" width="400" height="500"></canvas>
+            </div>
+            <div class="controls">
+                <p id="frogScore">Высота: 0</p>
+                <button class="btn" onclick="startFrog()">СТАРТ</button>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>© 2025 НИИ «Кибернетика» им. Глушкова</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
